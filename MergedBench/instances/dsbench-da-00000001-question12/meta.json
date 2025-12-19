@@ -1,0 +1,26 @@
+{
+  "instance_id": "dsbench-da-00000001-question12",
+  "source": "DSBench",
+  "original_id": "00000001/question12",
+  "gold_answer": "$547,335",
+  "table_files": [
+    {
+      "filename": "MO16-Round-1-Sec-2-Chip-Off-The-Old-Block.xlsx",
+      "path": "table/MO16-Round-1-Sec-2-Chip-Off-The-Old-Block.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "5b5e9b50b6c205357c7518887c5cf7d63d2d090b4ee0117d47448019b433aaf1",
+      "original_filename": "MO16-Round-1-Sec-2-Chip-Off-The-Old-Block.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "77d3578a2e0fe98f97095268cf6aa6b056f0e4966bd67007db82cd079cfb9d0b"
+    }
+  ],
+  "original_answer_code": "E"
+}

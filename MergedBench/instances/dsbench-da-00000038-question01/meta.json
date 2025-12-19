@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000038-question01",
+  "source": "DSBench",
+  "original_id": "00000038/question1",
+  "gold_answer": "D",
+  "table_files": [
+    {
+      "filename": "MO13-Energy-Operations-Workbook.xlsx",
+      "path": "table/MO13-Energy-Operations-Workbook.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "0f68007a7a09b04b289a033f3fd46b6c3e56a3feb6f8cb78b6bf55b26563d579",
+      "original_filename": "MO13-Energy-Operations-Workbook.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "7671ca19a36ae0e19edc7e2bd9d040a883822db60e4e511973a0ed3c1662dc83"
+    }
+  ]
+}

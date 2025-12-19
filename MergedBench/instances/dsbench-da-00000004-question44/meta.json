@@ -1,0 +1,40 @@
+{
+  "instance_id": "dsbench-da-00000004-question44",
+  "source": "DSBench",
+  "original_id": "00000004/question44",
+  "gold_answer": "I",
+  "table_files": [
+    {
+      "filename": "MO17-Round-1-Sec-4-Go-With-The-Flow-data.xlsx",
+      "path": "table/MO17-Round-1-Sec-4-Go-With-The-Flow-data.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "a6e79316b780bb8576a92392af70128c6074afc27aa5324591ff40fbc21c5984",
+      "original_filename": "MO17-Round-1-Sec-4-Go-With-The-Flow-data.xlsx"
+    },
+    {
+      "filename": "calculations_sheet.csv",
+      "path": "table/calculations_sheet.csv",
+      "file_type": "table",
+      "extension": ".csv",
+      "sha256": "e607fa69c68b5338c011be741ff94f08784c0fa0c11a1b4e63b5873f5ae5fb52",
+      "original_filename": "calculations_sheet.csv"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "f0430592ff5053149a7525f56012aefdcacb43a22e15bf561a80029398cac827"
+    },
+    {
+      "filename": "flow.jpg",
+      "path": "context/flow.jpg",
+      "file_type": "image",
+      "extension": ".jpg",
+      "sha256": "d2fc28ee4ca223b5171baed81d62989483ac56a07a9470c4cfa86beb5dea28da"
+    }
+  ]
+}

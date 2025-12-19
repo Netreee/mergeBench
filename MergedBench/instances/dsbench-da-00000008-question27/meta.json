@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000008-question27",
+  "source": "DSBench",
+  "original_id": "00000008/question27",
+  "gold_answer": "I",
+  "table_files": [
+    {
+      "filename": "MO17-Round-2-Section-3-System-Allocation-Workbook.xlsx",
+      "path": "table/MO17-Round-2-Section-3-System-Allocation-Workbook.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "4abce624a8fd6488cdc4b55614215463bab04a064c87d0c2006132470263fe1e",
+      "original_filename": "MO17-Round-2-Section-3-System-Allocation-Workbook.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "3c15753c40f1add82098abd32118fa7ed4f78eae7f38d590099008ecdbc95b17"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "instance_id": "gaia-2023-val-7cc4acfa-63fd-4acc-a1a1-e8e529e0a97f",
+  "source": "GAIA",
+  "original_id": "7cc4acfa-63fd-4acc-a1a1-e8e529e0a97f",
+  "data_type": "table_file",
+  "gold_answer": "Wharvton",
+  "table_files": [
+    {
+      "filename": "7cc4acfa-63fd-4acc-a1a1-e8e529e0a97f.xlsx",
+      "path": "table/7cc4acfa-63fd-4acc-a1a1-e8e529e0a97f.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "196b64ea8f72841cb0c4fc972ca82a28e74de926c402bb043305e12e05e012b7",
+      "original_filename": "7cc4acfa-63fd-4acc-a1a1-e8e529e0a97f.xlsx"
+    }
+  ],
+  "context_files": []
+}

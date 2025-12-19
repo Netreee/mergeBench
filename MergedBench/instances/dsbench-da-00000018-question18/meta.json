@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000018-question18",
+  "source": "DSBench",
+  "original_id": "00000018/question18",
+  "gold_answer": "D",
+  "table_files": [
+    {
+      "filename": "MO17-Round-1-Sec-2-Castles-In-The-Air-data.xlsx",
+      "path": "table/MO17-Round-1-Sec-2-Castles-In-The-Air-data.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "29aba1dcbdd5ff6684a72c3d78cb537392720d3599a4692b7c86d7481102a2cd",
+      "original_filename": "MO17-Round-1-Sec-2-Castles-In-The-Air-data.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "f8e5318d549f4f21cf874e50a9f9f5f43a4b5f79362a9bac550e82a4413417d2"
+    }
+  ]
+}

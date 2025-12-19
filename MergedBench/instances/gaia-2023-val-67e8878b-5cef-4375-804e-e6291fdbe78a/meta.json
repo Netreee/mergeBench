@@ -1,0 +1,26 @@
+{
+  "instance_id": "gaia-2023-val-67e8878b-5cef-4375-804e-e6291fdbe78a",
+  "source": "GAIA",
+  "original_id": "67e8878b-5cef-4375-804e-e6291fdbe78a",
+  "data_type": "doc_file",
+  "gold_answer": "Hotels",
+  "table_files": [
+    {
+      "filename": "67e8878b-5cef-4375-804e-e6291fdbe78a.pdf",
+      "path": "table/67e8878b-5cef-4375-804e-e6291fdbe78a.pdf",
+      "file_type": "document",
+      "extension": ".pdf",
+      "sha256": "3436d91663040f778b945de6df35552e5eefd54fecbfec755f599e88b841ac02",
+      "original_filename": "67e8878b-5cef-4375-804e-e6291fdbe78a.pdf"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "NOTICE",
+      "path": "context/NOTICE",
+      "file_type": "text",
+      "extension": "",
+      "sha256": "a0d81332495039e3678d2ff79a5e0cc21f32c9b3e2e47ed56cdac37feef6da99"
+    }
+  ]
+}

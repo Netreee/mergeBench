@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000007-question17",
+  "source": "DSBench",
+  "original_id": "00000007/question17",
+  "gold_answer": "1.613",
+  "table_files": [
+    {
+      "filename": "MO2017-Finals-Sec-2-Funding-Fun.xlsb",
+      "path": "table/MO2017-Finals-Sec-2-Funding-Fun.xlsb",
+      "file_type": "table",
+      "extension": ".xlsb",
+      "sha256": "146a10a15b408a5b94287a9e9277b6202e70fc81c20c1171d4b31b7ea5d00f5d",
+      "original_filename": "MO2017-Finals-Sec-2-Funding-Fun.xlsb"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "3dc4c1760f4a5d5ff1c3ad3b5a394bc888c5808a56213925191ec1606faf2362"
+    }
+  ]
+}

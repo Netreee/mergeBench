@@ -1,0 +1,32 @@
+{
+  "instance_id": "dsbench-da-00000009-question11",
+  "source": "DSBench",
+  "original_id": "00000009/question11",
+  "gold_answer": "{'Q': 11, '# of words': 108, 'Xth word': 'BASIC', 'Highest Word': 'SQUAB', 'Highest Score': 36}",
+  "table_files": [
+    {
+      "filename": "MO2017-Finals-Sec-3-Word-Play (1).xlsb",
+      "path": "table/MO2017-Finals-Sec-3-Word-Play (1).xlsb",
+      "file_type": "table",
+      "extension": ".xlsb",
+      "sha256": "1739f6ee5e3240e9385b7cf31e7867ec5facfbe22f8e2756f552125a4b566fe8",
+      "original_filename": "MO2017-Finals-Sec-3-Word-Play (1).xlsb"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "bbb27840ea537e06169028576ccbc047ec9a84eba1e904594cb70132a53dcce7"
+    },
+    {
+      "filename": "image.jpg",
+      "path": "context/image.jpg",
+      "file_type": "image",
+      "extension": ".jpg",
+      "sha256": "c02221775143b78250381ddb2dba47a4d7ed19995eae752928a6c28b5b169de1"
+    }
+  ]
+}

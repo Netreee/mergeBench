@@ -1,0 +1,26 @@
+{
+  "instance_id": "dsbench-da-00000028-question03",
+  "source": "DSBench",
+  "original_id": "00000028/question3",
+  "gold_answer": "$7,245",
+  "table_files": [
+    {
+      "filename": "MO15-Round-1-Sec-4-Options-to-Call-Data.xlsx",
+      "path": "table/MO15-Round-1-Sec-4-Options-to-Call-Data.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "9a0c4f4dd9eb9c60e3d15d257e35e0e7aa56f22a9bfe5f3b93baa9f937e18d92",
+      "original_filename": "MO15-Round-1-Sec-4-Options-to-Call-Data.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "f357bcf97316460bd3e1e923df573c7687f5a1a247c4b37feda204263251ef95"
+    }
+  ],
+  "original_answer_code": "D"
+}

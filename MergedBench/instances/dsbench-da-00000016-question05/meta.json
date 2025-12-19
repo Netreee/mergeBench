@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000016-question05",
+  "source": "DSBench",
+  "original_id": "00000016/question5",
+  "gold_answer": "H",
+  "table_files": [
+    {
+      "filename": "MO17-Round-2-Section-1-Collect-the-Cash-Spreadsheet-Format (1).xlsx",
+      "path": "table/MO17-Round-2-Section-1-Collect-the-Cash-Spreadsheet-Format (1).xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "18e451f9811e90b2ffcdab468f150cc8059f279dfee17f3d5fc036b5527116f2",
+      "original_filename": "MO17-Round-2-Section-1-Collect-the-Cash-Spreadsheet-Format (1).xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "f83655f275c570e0b4c1fbc0fdc7df0595a582971a985396d990f19b505fea2a"
+    }
+  ]
+}

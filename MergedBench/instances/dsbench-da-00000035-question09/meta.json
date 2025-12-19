@@ -1,0 +1,40 @@
+{
+  "instance_id": "dsbench-da-00000035-question09",
+  "source": "DSBench",
+  "original_id": "00000035/question9",
+  "gold_answer": "B",
+  "table_files": [
+    {
+      "filename": "mock_data.xlsx",
+      "path": "table/mock_data.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "fe822562cc3af516ff5a4e69e1a8d72242205b000492342e8c101d96d3e731c6",
+      "original_filename": "mock_data.xlsx"
+    },
+    {
+      "filename": "MO13-Hard-Times-Assumptions.xlsx",
+      "path": "table/MO13-Hard-Times-Assumptions.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "2484e489144263e77181ca24bdfc0c1292d2ab8c3946c43eee56a0981eaa239b",
+      "original_filename": "MO13-Hard-Times-Assumptions.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "8819a615c986508ed5d286ec9a30ac822f55e3c706d4a3344d5c076205eadb19"
+    },
+    {
+      "filename": "image.jpg",
+      "path": "context/image.jpg",
+      "file_type": "image",
+      "extension": ".jpg",
+      "sha256": "42200852520a7e68a2ea5800a9135acc523c9eca1ec7e5959cd30af971dffd2a"
+    }
+  ]
+}

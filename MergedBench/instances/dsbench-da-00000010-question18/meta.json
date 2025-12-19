@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000010-question18",
+  "source": "DSBench",
+  "original_id": "00000010/question18",
+  "gold_answer": "113542",
+  "table_files": [
+    {
+      "filename": "MO2017-Finals-Sec-1-Ladder-Up.xlsx",
+      "path": "table/MO2017-Finals-Sec-1-Ladder-Up.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "c75972140de482b793a49047ede5d5c74b850cdc358d996694a45473de1005c7",
+      "original_filename": "MO2017-Finals-Sec-1-Ladder-Up.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "3c98fcfe106cd9f63cddac20bec37dd6b41740224af7b4320e1ba29216641d4b"
+    }
+  ]
+}

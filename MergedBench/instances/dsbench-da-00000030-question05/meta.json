@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000030-question05",
+  "source": "DSBench",
+  "original_id": "00000030/question5",
+  "gold_answer": "C",
+  "table_files": [
+    {
+      "filename": "MO14-Time-is-Money-Data.xlsx",
+      "path": "table/MO14-Time-is-Money-Data.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "d604fd8b5c6bacf0514482f260143cdbb1bb104cbc91d39d41708b030a308e32",
+      "original_filename": "MO14-Time-is-Money-Data.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "18050d2a81fd42504e9790b6eadb571a662d05d90dddeb813aedd9557a2a1432"
+    }
+  ]
+}

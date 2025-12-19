@@ -1,0 +1,18 @@
+{
+  "instance_id": "gaia-2023-val-076c8171-9b3b-49b9-a477-244d2a532826",
+  "source": "GAIA",
+  "original_id": "076c8171-9b3b-49b9-a477-244d2a532826",
+  "data_type": "table_file",
+  "gold_answer": "Finance",
+  "table_files": [
+    {
+      "filename": "076c8171-9b3b-49b9-a477-244d2a532826.xlsx",
+      "path": "table/076c8171-9b3b-49b9-a477-244d2a532826.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "bf519b6a358b21d10525b5d4bc3db4594d194f7a1aed54ae91f3ff0355eb764c",
+      "original_filename": "076c8171-9b3b-49b9-a477-244d2a532826.xlsx"
+    }
+  ],
+  "context_files": []
+}

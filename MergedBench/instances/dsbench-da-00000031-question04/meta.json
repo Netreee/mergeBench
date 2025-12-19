@@ -1,0 +1,24 @@
+{
+  "instance_id": "dsbench-da-00000031-question04",
+  "source": "DSBench",
+  "original_id": "00000031/question4",
+  "gold_answer": "Square 6",
+  "table_files": [],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "4da9732813e9a2c2acb8933c314edd56fc66fd40711a883221f0dc83d9566bee"
+    },
+    {
+      "filename": "image.jpg",
+      "path": "context/image.jpg",
+      "file_type": "image",
+      "extension": ".jpg",
+      "sha256": "a2af9f06d571a0fa43eb4db5a8f3be3163db50958f6e701af85f50a8a19c2e02"
+    }
+  ],
+  "original_answer_code": "B"
+}

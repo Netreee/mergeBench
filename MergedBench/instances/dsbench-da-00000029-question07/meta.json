@@ -1,0 +1,26 @@
+{
+  "instance_id": "dsbench-da-00000029-question07",
+  "source": "DSBench",
+  "original_id": "00000029/question7",
+  "gold_answer": "(9,428.79 )",
+  "table_files": [
+    {
+      "filename": "MO14-Stepping-Up.xlsx",
+      "path": "table/MO14-Stepping-Up.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "8390094308ba3b2e2979d01fc9be7e9ec0b4da529621ccd4c6c2c7b63997f2af",
+      "original_filename": "MO14-Stepping-Up.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "38844ec87f8470af54a5ec223fa4f6397b577c2c04244472c31d0f23e8697740"
+    }
+  ],
+  "original_answer_code": "F"
+}

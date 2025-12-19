@@ -1,0 +1,18 @@
+{
+  "instance_id": "gaia-2023-val-4d51c4bf-4b0e-4f3d-897b-3f6687a7d9f2",
+  "source": "GAIA",
+  "original_id": "4d51c4bf-4b0e-4f3d-897b-3f6687a7d9f2",
+  "data_type": "table_file",
+  "gold_answer": "8",
+  "table_files": [
+    {
+      "filename": "4d51c4bf-4b0e-4f3d-897b-3f6687a7d9f2.xlsx",
+      "path": "table/4d51c4bf-4b0e-4f3d-897b-3f6687a7d9f2.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "fd986045e0777b82bd0ea62c3f72fb8a8e9c244c093264de2858e93ae1fc1b7a",
+      "original_filename": "4d51c4bf-4b0e-4f3d-897b-3f6687a7d9f2.xlsx"
+    }
+  ],
+  "context_files": []
+}

@@ -1,0 +1,26 @@
+{
+  "instance_id": "gaia-2023-val-e9a2c537-8232-4c3f-85b0-b52de6bcba99",
+  "source": "GAIA",
+  "original_id": "e9a2c537-8232-4c3f-85b0-b52de6bcba99",
+  "data_type": "doc_file",
+  "gold_answer": "7",
+  "table_files": [
+    {
+      "filename": "e9a2c537-8232-4c3f-85b0-b52de6bcba99.pdf",
+      "path": "table/e9a2c537-8232-4c3f-85b0-b52de6bcba99.pdf",
+      "file_type": "document",
+      "extension": ".pdf",
+      "sha256": "754d88b4edf7ac490263f1bc1987bbb26f84df444d05317e69b5a2874e321dc2",
+      "original_filename": "e9a2c537-8232-4c3f-85b0-b52de6bcba99.pdf"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "NOTICE",
+      "path": "context/NOTICE",
+      "file_type": "text",
+      "extension": "",
+      "sha256": "a0d81332495039e3678d2ff79a5e0cc21f32c9b3e2e47ed56cdac37feef6da99"
+    }
+  ]
+}

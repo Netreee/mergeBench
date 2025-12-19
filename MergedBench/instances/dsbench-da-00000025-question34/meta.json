@@ -1,0 +1,26 @@
+{
+  "instance_id": "dsbench-da-00000025-question34",
+  "source": "DSBench",
+  "original_id": "00000025/question34",
+  "gold_answer": "133,499.44",
+  "table_files": [
+    {
+      "filename": "MO15-Tax-Data (1).xlsx",
+      "path": "table/MO15-Tax-Data (1).xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "08657c854b2c84f832d0fe31574e78e3664bd8036e68e984e0f5905f1c8a6494",
+      "original_filename": "MO15-Tax-Data (1).xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "a308cb8eaf8054a6dbe9610695d977ec57a11491e52a5fc1f3c531c5bda84f5c"
+    }
+  ],
+  "original_answer_code": "A"
+}

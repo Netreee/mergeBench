@@ -1,0 +1,9 @@
+{
+  "total_instances": 491,
+  "dsbench_count": 466,
+  "gaia_count": 25,
+  "gaia_skipped": 140,
+  "failures": 0,
+  "failure_details": [],
+  "timestamp": "2025-12-19T17:10:35.629646"
+}

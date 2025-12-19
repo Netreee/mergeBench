@@ -1,0 +1,18 @@
+{
+  "instance_id": "gaia-2023-val-da52d699-e8d2-4dc5-9191-a2199e0b6a9b",
+  "source": "GAIA",
+  "original_id": "da52d699-e8d2-4dc5-9191-a2199e0b6a9b",
+  "data_type": "table_file",
+  "gold_answer": "Out of the Silent Planet",
+  "table_files": [
+    {
+      "filename": "da52d699-e8d2-4dc5-9191-a2199e0b6a9b.xlsx",
+      "path": "table/da52d699-e8d2-4dc5-9191-a2199e0b6a9b.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "2e206df1e29c9039795cec09873c918e5625a89ca0c5d427ea1ed405306df9b0",
+      "original_filename": "da52d699-e8d2-4dc5-9191-a2199e0b6a9b.xlsx"
+    }
+  ],
+  "context_files": []
+}

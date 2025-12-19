@@ -1,0 +1,18 @@
+{
+  "instance_id": "gaia-2023-val-edd4d4f2-1a58-45c4-b038-67337af4e029",
+  "source": "GAIA",
+  "original_id": "edd4d4f2-1a58-45c4-b038-67337af4e029",
+  "data_type": "table_file",
+  "gold_answer": "Berkshire",
+  "table_files": [
+    {
+      "filename": "edd4d4f2-1a58-45c4-b038-67337af4e029.xlsx",
+      "path": "table/edd4d4f2-1a58-45c4-b038-67337af4e029.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "da626bd5d644ac953bd85200d7be897b5f07cc85684959fcba1f93404e823fa7",
+      "original_filename": "edd4d4f2-1a58-45c4-b038-67337af4e029.xlsx"
+    }
+  ],
+  "context_files": []
+}

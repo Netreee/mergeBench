@@ -1,0 +1,16 @@
+{
+  "instance_id": "dsbench-da-00000041-question05",
+  "source": "DSBench",
+  "original_id": "00000041/question5",
+  "gold_answer": "A",
+  "table_files": [],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "7a9de0230b7aa956bbe5c59edf1f541df6f56feca817c3a4dd6b63b357642fa8"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000020-question35",
+  "source": "DSBench",
+  "original_id": "00000020/question35",
+  "gold_answer": "14978914492",
+  "table_files": [
+    {
+      "filename": "MO16-Round-2-Sec-4-Maximize-the-Benefit.xlsx",
+      "path": "table/MO16-Round-2-Sec-4-Maximize-the-Benefit.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "b0cc66277585aacd50206c909b95cab8c74b136b5f65bda082069d2895722c6d",
+      "original_filename": "MO16-Round-2-Sec-4-Maximize-the-Benefit.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "838d9b314af4117f1297609e6d3cf4305143e86553a7eca500eb82a41c5ad4d5"
+    }
+  ]
+}

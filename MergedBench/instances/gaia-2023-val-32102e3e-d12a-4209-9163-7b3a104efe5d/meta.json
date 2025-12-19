@@ -1,0 +1,18 @@
+{
+  "instance_id": "gaia-2023-val-32102e3e-d12a-4209-9163-7b3a104efe5d",
+  "source": "GAIA",
+  "original_id": "32102e3e-d12a-4209-9163-7b3a104efe5d",
+  "data_type": "table_file",
+  "gold_answer": "Time-Parking 2: Parallel Universe",
+  "table_files": [
+    {
+      "filename": "32102e3e-d12a-4209-9163-7b3a104efe5d.xlsx",
+      "path": "table/32102e3e-d12a-4209-9163-7b3a104efe5d.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "00eaa56ea180cc40ad8ab7ffcd2c400eb1a466a68231a4de243650f3d32e1840",
+      "original_filename": "32102e3e-d12a-4209-9163-7b3a104efe5d.xlsx"
+    }
+  ],
+  "context_files": []
+}

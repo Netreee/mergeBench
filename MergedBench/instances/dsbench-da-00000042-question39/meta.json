@@ -1,0 +1,16 @@
+{
+  "instance_id": "dsbench-da-00000042-question39",
+  "source": "DSBench",
+  "original_id": "00000042/question39",
+  "gold_answer": "ACCRINT",
+  "table_files": [],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "db3ff912fc1f4ba4514bea8a48732ebf0462595f6901f1afdaa694621c900ddd"
+    }
+  ]
+}

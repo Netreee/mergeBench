@@ -1,0 +1,25 @@
+{
+  "instance_id": "dsbench-da-00000011-question04",
+  "source": "DSBench",
+  "original_id": "00000011/question4",
+  "gold_answer": "A",
+  "table_files": [
+    {
+      "filename": "MO14-Purple-City.xlsx",
+      "path": "table/MO14-Purple-City.xlsx",
+      "file_type": "table",
+      "extension": ".xlsx",
+      "sha256": "819be0a05aac0344574e38df3ef7d49bc5feb414eb3dfee4d585a7fe7b2efef9",
+      "original_filename": "MO14-Purple-City.xlsx"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "introduction.txt",
+      "path": "context/introduction.txt",
+      "file_type": "text",
+      "extension": ".txt",
+      "sha256": "29df23021810ef720821fc27195e33b2e819a896660e08c358e87e4116048063"
+    }
+  ]
+}

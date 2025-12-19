@@ -1,0 +1,26 @@
+{
+  "instance_id": "gaia-2023-val-366e2f2b-8632-4ef2-81eb-bc3877489217",
+  "source": "GAIA",
+  "original_id": "366e2f2b-8632-4ef2-81eb-bc3877489217",
+  "data_type": "doc_file",
+  "gold_answer": "Shelley's place",
+  "table_files": [
+    {
+      "filename": "366e2f2b-8632-4ef2-81eb-bc3877489217.pdf",
+      "path": "table/366e2f2b-8632-4ef2-81eb-bc3877489217.pdf",
+      "file_type": "document",
+      "extension": ".pdf",
+      "sha256": "3436d91663040f778b945de6df35552e5eefd54fecbfec755f599e88b841ac02",
+      "original_filename": "366e2f2b-8632-4ef2-81eb-bc3877489217.pdf"
+    }
+  ],
+  "context_files": [
+    {
+      "filename": "NOTICE",
+      "path": "context/NOTICE",
+      "file_type": "text",
+      "extension": "",
+      "sha256": "a0d81332495039e3678d2ff79a5e0cc21f32c9b3e2e47ed56cdac37feef6da99"
+    }
+  ]
+}
